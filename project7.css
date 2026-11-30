@@ -1,0 +1,425 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f3f3;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Header */
+header {
+    padding: 28px 20px;
+    background: #222;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+header p {
+    margin-bottom: 0;
+    color: #ddd;
+}
+
+/* Navigation */
+.nav-links {
+    padding: 12px;
+    background: #ddd;
+    text-align: center;
+}
+
+.nav-links a {
+    margin: 0 14px;
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 22px auto;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+h2 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Services */
+.service {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.service:last-child {
+    border-bottom: none;
+}
+
+.service h3,
+.service p {
+    margin: 4px 0;
+}
+
+.service-price {
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+/* Barbers */
+.barber-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.barber-option {
+    flex: 1 1 220px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    padding: 15px;
+    border: 1px solid #aaa;
+    cursor: pointer;
+}
+
+.barber-option:hover {
+    background: #f3f3f3;
+}
+
+.barber-option input {
+    width: auto;
+    margin-top: 5px;
+}
+
+.rating {
+    display: inline-block;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-top: 13px;
+    font-weight: bold;
+}
+
+/* Form Inputs */
+input,
+select,
+textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    background: white;
+    color: #222;
+    font: inherit;
+}
+
+.barber-option input {
+    width: auto;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #555;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 3px;
+    background: #222;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+button:disabled {
+    background: #888;
+    cursor: wait;
+}
+
+/* Cancel Booking Button */
+.cancel-button {
+    margin-top: 0;
+    padding: 7px 11px;
+    background: #666;
+}
+
+/* Booking Message */
+.message {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background: #eee;
+    border-left: 4px solid #333;
+}
+
+/* Location Status */
+#locationStatus {
+    margin: 6px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Booking List */
+.booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.booking-item:last-child {
+    border-bottom: none;
+}
+
+.booking-item p {
+    margin: 3px 0;
+    overflow-wrap: anywhere;
+}
+
+.empty-message {
+    color: #666;
+}
+
+/* Footer */
+footer {
+    padding: 18px;
+    background: #222;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #050505,
+        #1c1c1c,
+        #000000
+    );
+
+    color: white;
+    text-align: center;
+    z-index: 9999;
+
+    transition: opacity 0.8s ease,
+                visibility 0.8s ease;
+}
+
+/* Welcome Logo */
+.welcome-logo {
+    font-size: 65px;
+    letter-spacing: 5px;
+}
+
+.welcome-logo span {
+    color: #D4AF37;
+}
+
+/* Welcome Text */
+.welcome-tagline {
+    font-size: 22px;
+    color: #D4AF37;
+}
+
+.welcome-description {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* Enter Button */
+.enter-button {
+    padding: 15px 35px;
+    background: #D4AF37;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enter-button:hover {
+    background: white;
+    transform: scale(1.08);
+}
+
+/* Hide Welcome Screen After Clicking */
+.welcome-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .service,
+    .booking-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .cancel-button {
+        margin-top: 8px;
+    }
+
+    .welcome-logo {
+        font-size: 45px;
+    }
+
+    .welcome-tagline {
+        font-size: 18px;
+    }
+
+    .welcome-description {
+        font-size: 14px;
+        padding: 0 15px;
+    }
+}
+
+/* Updated Services Section */
+
+#services {
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+#services h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#services > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Service Cards */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background-color: #f5f2f2;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.service-card p {
+    color: #ff6b00;
+    font-weight: bold;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-card img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+}

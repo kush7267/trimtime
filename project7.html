@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrimTime | Home Grooming</title>
+
+   <link rel="stylesheet" href="project7.css">
+
+  
+</head>
+
+
+
+
+<body>
+
+  <!-- ADD WELCOME SCREEN HERE -->
+  <div class="welcome-screen" id="welcomeScreen">
+
+    <h1 class="welcome-logo">
+      TRIM<span>TIME</span>
+    </h1>
+
+    <p class="welcome-tagline">
+      Your Style. Your Place.
+    </p>
+
+    <p class="welcome-description">
+      Premium Hair & Beard Grooming At Your Home
+    </p>
+
+    <button class="enter-button" id="enterButton">
+      Enter TrimTime →
+    </button>
+
+  </div>
+  <!-- WELCOME SCREEN ENDS -->
+
+ 
+
+
+  <header>
+    <h1>TrimTime</h1>
+    <p>Haircuts and grooming at home</p>
+  </header>
+
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#barbers">Barbers</a>
+    <a href="#booking">Book a Visit</a>
+    <a href="#myBookings">My Bookings</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About TrimTime</h2>
+      <p>
+        TrimTime helps you request a hairstylist to visit your home.
+        Choose a service, select a barber, and pick a date that works for you.
+      </p>
+    </section>
+
+    
+<section id="services">
+    <h2>Our Services</h2>
+    <p>Choose your favourite grooming service.</p>
+
+    <div class="services-container">
+
+        <div class="service-card">
+          
+            <h3>Haircut & Wash</h3>
+            <p>From ₹199</p>
+        </div>
+
+        <div class="service-card">
+
+            <h3>Hair Colour</h3>
+            <p>From ₹499</p>
+        </div>
+
+        <div class="service-card">
+           
+            <h3>Hair Styling</h3>
+            <p>From ₹299</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Beard Grooming</h3>
+            <p>From ₹149</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Face Treatment</h3>
+            <p>From ₹399</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Hair Treatment</h3>
+            <p>From ₹599</p>
+        </div>
+
+    </div>
+</section>
+
+    <section id="barbers">
+      <h2>Choose a Barber</h2>
+      <p>Select a barber. Their rating is shown beside their profile.</p>
+
+      <div class="barber-list">
+        <label class="barber-option">
+          <input type="radio" name="barber" value="Rahul Sharma" required>
+          <span>
+            <strong>Rahul Sharma</strong><br>
+            Haircuts and Beard grooming<br>
+          </span>
+        </label>
+
+        <label class="barber-option">
+          <input type="radio" name="barber" value="Aman Verma" required>
+          <span>
+            <strong>Aman Verma</strong><br>
+            Hair color and styling<br>
+          </span>
+        </label>
+
+        <label class="barber-option">
+          <input type="radio" name="barber" value="Karan Singh" required>
+          <span>
+            <strong>Karan Singh</strong><br>
+            Hair and Face treatment<br>
+            
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <ol>
+        <li>Choose a service.</li>
+        <li>Select a barber.</li>
+        <li>Pick a date and enter your address, or share your location.</li>
+        <li>Save your booking request.</li>
+      </ol>
+    </section>
+
+    <section id="booking">
+      <h2>Book a Visit</h2>
+      <p>Complete the form to save a booking in this browser.</p>
+
+      <form id="bookingForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label for="barberChoice">Selected barber</label>
+        <select id="barberChoice" required>
+          <option value="">Choose a barber above</option>
+          <option value="Rahul Sharma">Rahul Sharma — 4.8 / 5</option>
+          <option value="Aman Verma">Aman Verma — 4.6 / 5</option>
+          <option value="Karan Singh">Karan Singh — 4.9 / 5</option>
+        </select>
+
+        <label for="serviceChoice">Choose a service</label>
+        <select id="serviceChoice" required>
+          <option value="">Select a service</option>
+          <option value="Haircut">Haircut</option>
+          <option value="Hair Styling">Hair Styling</option>
+          <option value="Beard Grooming">Beard Grooming</option>
+        </select>
+
+        <label for="date">Preferred date</label>
+        <input type="date" id="date" required>
+
+        <label for="address">Address or location</label>
+        <textarea
+          id="address"
+          rows="3"
+          placeholder="Enter your address or use the location button"
+          required
+        ></textarea>
+
+        <button type="button" id="locationButton">Use My Current Location</button>
+        <p id="locationStatus" aria-live="polite"></p>
+
+        <button type="submit">Save Booking</button>
+      </form>
+
+      <div id="message" class="message" role="status"></div>
+    </section>
+
+    <section id="myBookings">
+      <h2>My Bookings</h2>
+      <div id="bookingList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>TrimTime | At-home grooming</p>
+  </footer>
+
+  <script src="project7.js"></script>
+</body>
+</html>
+
+ 
